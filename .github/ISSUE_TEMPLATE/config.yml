@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private report by email
+    url: mailto:haosfeedbackmail@icloud.com
+    about: For anything you'd rather not post publicly, or if you don't have a GitHub account. In HAOS, Settings → Feedback & Support → Write Email… attaches the diagnostics for you.

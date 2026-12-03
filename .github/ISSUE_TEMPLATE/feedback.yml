@@ -1,0 +1,32 @@
+name: Feedback
+description: An idea, a wish, or what you like and don't.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** For private feedback, email [haosfeedbackmail@icloud.com](mailto:haosfeedbackmail@icloud.com), or choose **Write Email…** under **Settings → Feedback & Support** in HAOS.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: HAOS version
+      description: From About HAOS, and whether it came from the App Store or GitHub.
+      placeholder: "1.0.0 (42), GitHub"
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "Version 27.2 (Build 27C123)"
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: |
+        HAOS copied them to your clipboard when it opened this page; paste them if they help, or drag in HAOS-Diagnostics.txt. IP and MAC addresses and your user name are taken out, but read them first: this issue is public.
+      render: text

@@ -65,7 +65,9 @@ For other clients, use the command `/Applications/HAOS.app/Contents/MacOS/HAOS` 
 
 ## Feedback and bug reports
 
-Choose **Send Feedback…** in the HAOS menu, or email [haosfeedbackmail@icloud.com](mailto:haosfeedbackmail@icloud.com).
+Choose **Report a Problem…** or **Send Feedback…** in the HAOS menu. HAOS opens a [new issue](https://github.com/LeonidEmelianov/HAOS-releases/issues/new/choose) here with your HAOS and macOS versions filled in, and copies its diagnostics to your clipboard for you to paste. It posts nothing itself, and HAOS takes IP and MAC addresses and your user name out of the diagnostics. Issues are public, so read them before you submit.
+
+For a private report, or without a GitHub account, email [haosfeedbackmail@icloud.com](mailto:haosfeedbackmail@icloud.com). **Settings → Feedback & Support → Write Email…** in HAOS writes the message with the diagnostics attached.
 
 ---
 

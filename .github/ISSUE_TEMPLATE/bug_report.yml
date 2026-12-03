@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in HAOS doesn't work.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** For a private report, email [haosfeedbackmail@icloud.com](mailto:haosfeedbackmail@icloud.com), or choose **Write Email…** under **Settings → Feedback & Support** in HAOS.
+
+        **Report a Problem…** in the HAOS menu fills in this form and copies HAOS's diagnostics to your clipboard.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what HAOS did instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: HAOS version
+      description: From About HAOS, and whether it came from the App Store or GitHub.
+      placeholder: "1.0.0 (42), GitHub"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "Version 27.2 (Build 27C123)"
+  - type: textarea
+    id: state
+    attributes:
+      label: What the HAOS menu said
+      description: The status at the top of the menu, and the last problem it showed.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        Paste what HAOS copied to your clipboard, or drag in HAOS-Diagnostics.txt (Copy Diagnostics under Settings → Feedback & Support copies it again). HAOS takes out IP and MAC addresses and your user name, but read it before you submit: this issue is public.
+      render: text
