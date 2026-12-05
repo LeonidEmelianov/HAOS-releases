@@ -3,5 +3,5 @@ contact_links:
   # GitHub shows only http(s) links here, so this goes to the README,
   # which has the address; mailto: links are dropped without a word.
   - name: Private report by email
-    url: https://github.com/LeonidEmelianov/HAOS-releases#feedback-and-bug-reports
+    url: https://github.com/LeonidEmelianov/haos-for-mac#feedback-and-bug-reports
     about: Email haosfeedbackmail@icloud.com for anything you'd rather not post publicly, or without a GitHub account. In HAOS, Settings → Feedback & Support → Write Email… attaches the diagnostics for you.

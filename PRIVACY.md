@@ -33,4 +33,4 @@ HAOS isn't directed at children and doesn't knowingly collect anything from anyo
 
 ## Changes and contact
 
-Changes to this policy will be posted here with a new effective date. Questions: [open an issue](https://github.com/LeonidEmelianov/HAOS-releases/issues) or email haosfeedbackmail@icloud.com.
+Changes to this policy will be posted here with a new effective date. Questions: [open an issue](https://github.com/LeonidEmelianov/haos-for-mac/issues) or email haosfeedbackmail@icloud.com.
